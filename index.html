@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AboutHistory | Opsi Font Klien</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        /* Mengambil semua jenis font sekaligus dari Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:wght@700&family=Inter:wght@300;400;600&family=Lora:wght@700&family=Playfair+Display:wght@700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Membuat class custom untuk masing-masing opsi font */
+        .font-cinzel { font-family: 'Cinzel', serif; }
+        .font-lora { font-family: 'Lora', serif; }
+        .font-cormorant { font-family: 'Cormorant Garamond', serif; }
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        
+        /* Animasi Slider Background */
+        @keyframes slide {
+            0%, 15%   { transform: translateX(0%); }
+            25%, 40%  { transform: translateX(-20%); }
+            50%, 65%  { transform: translateX(-40%); }
+            75%, 90%  { transform: translateX(-60%); }
+            100%      { transform: translateX(-80%); }
+        }
+        
+        .animate-slider {
+            animation: slide 20s infinite cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        /* Transisi Mobile Menu */
+        #mobile-menu {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        #mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 overflow-x-hidden">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="flex items-center justify-between px-6 md:px-8 py-3 relative z-20 bg-white">
+            <a href="#" class="flex-shrink-0">
+                <img src="assets/img/logo1.png" alt="Logo AboutHistory" class="h-12 md:h-16 w-auto">
+            </a>
+            
+            <div class="hidden md:flex space-x-8 font-medium items-center">
+                <a href="#" class="hover:text-amber-700 transition">Beranda</a>
+                <a href="#about" class="hover:text-amber-700 transition">Tentang Kami</a>
+                <a href="#services" class="hover:text-amber-700 transition">Galeri</a>
+                <a href="#archive" class="hover:text-amber-700 transition">Karir</a>
+            </div>
+            
+            <div class="hidden md:block relative group">
+                <button class="bg-amber-800 text-white px-5 py-2 rounded-full hover:bg-amber-900 transition flex items-center gap-2">
+                    Contact <i class="fas fa-chevron-down text-xs"></i>
+                </button>
+                <div class="absolute right-0 top-full pt-2 w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                    <div class="bg-white rounded-lg shadow-xl py-2 border border-stone-100 overflow-hidden">
+                        <a href="#" target="_blank" class="flex items-center px-4 py-3 text-sm text-stone-700 hover:bg-amber-50 hover:text-amber-800 transition">
+                            <i class="fab fa-whatsapp w-6 text-green-600 text-lg"></i> Whatsapp
+                        </a>
+                        <a href="https://www.instagram.com/abouthistory.id?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="flex items-center px-4 py-3 text-sm text-stone-700 hover:bg-amber-50 hover:text-amber-800 transition">
+                            <i class="fab fa-instagram w-6 text-pink-600 text-lg"></i> Instagram
+                        </a>
+                        <a href="https://www.linkedin.com/company/abouthistory-id/" target="_blank" class="flex items-center px-4 py-3 text-sm text-stone-700 hover:bg-amber-50 hover:text-amber-800 transition">
+                            <i class="fab fa-linkedin w-6 text-blue-700 text-lg"></i> Linkedin
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-button" class="text-stone-800 hover:text-amber-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden bg-white border-t border-stone-100 absolute w-full left-0 z-10 shadow-lg">
+            <div class="px-6 py-4 flex flex-col space-y-4">
+                <a href="#" class="text-stone-800 hover:text-amber-700 font-medium">Beranda</a>
+                <a href="#about" class="text-stone-800 hover:text-amber-700 font-medium">Tentang Kami</a>
+                <a href="#services" class="text-stone-800 hover:text-amber-700 font-medium">Galeri</a>
+                <a href="#archive" class="text-stone-800 hover:text-amber-700 font-medium">Karir</a>
+                
+                <hr class="border-stone-200">
+                
+                <div class="text-stone-500 text-sm font-semibold mb-1">Hubungi Kami:</div>
+                <div class="flex flex-col space-y-3">
+                    <a href="#" target="_blank" class="flex items-center text-stone-700 hover:text-amber-800">
+                        <i class="fab fa-whatsapp w-6 text-green-600 text-lg"></i> Whatsapp
+                    </a>
+                    <a href="https://www.instagram.com/abouthistory.id?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="flex items-center text-stone-700 hover:text-amber-800">
+                        <i class="fab fa-instagram w-6 text-pink-600 text-lg"></i> Instagram
+                    </a>
+                    <a href="https://www.linkedin.com/company/abouthistory-id/" target="_blank" class="flex items-center text-stone-700 hover:text-amber-800">
+                        <i class="fab fa-linkedin w-6 text-blue-700 text-lg"></i> Linkedin
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative w-full min-h-screen py-24 flex items-center justify-center text-center text-white px-4 overflow-hidden">
+        
+        <div class="absolute top-0 left-0 h-full w-[500%] z-0 flex animate-slider">
+            <div class="w-1/5 h-full bg-cover bg-center grayscale contrast-125" style="background-image: url('https://images.unsplash.com/photo-1584824486516-0555a07fc511?auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="w-1/5 h-full bg-cover bg-center grayscale contrast-125" style="background-image: url('https://images.unsplash.com/photo-1605333391744-121575824810?auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="w-1/5 h-full bg-cover bg-center grayscale contrast-125" style="background-image: url('https://images.unsplash.com/photo-1555899434-94d1368aa7af?auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="w-1/5 h-full bg-cover bg-center grayscale contrast-125" style="background-image: url('https://images.unsplash.com/photo-1518047915354-94943fcfbbdc?auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="w-1/5 h-full bg-cover bg-center grayscale contrast-125" style="background-image: url('https://images.unsplash.com/photo-1584824486516-0555a07fc511?auto=format&fit=crop&w=1350&q=80')"></div>
+        </div>
+        
+        <div class="absolute inset-0 z-10 bg-black/60"></div>
+        
+        <div class="relative z-20 max-w-4xl mx-auto w-full px-4 flex flex-col gap-16 md:gap-20">
+            
+            <div>
+                <span class="bg-amber-600/80 text-white text-xs md:text-sm font-bold px-4 py-1.5 rounded-full uppercase tracking-widest mb-6 inline-block border border-amber-400">Opsi 1: Cinzel (Megah & Romawi)</span>
+                <h1 class="font-cinzel uppercase tracking-wide">
+                    <div class="flex items-end justify-center gap-2 md:gap-4 mb-1 md:mb-2">
+                        <span class="text-4xl sm:text-5xl md:text-[4rem] font-bold leading-none">JELAJAHI</span>
+                        <span class="text-sm sm:text-xl md:text-2xl font-bold tracking-widest pb-1">MASA LALU</span>
+                    </div>
+                    <div class="flex items-end justify-center gap-2 md:gap-4">
+                        <span class="text-sm sm:text-xl md:text-2xl font-bold tracking-widest pb-1">PAHAMI</span>
+                        <span class="text-4xl sm:text-5xl md:text-[4rem] font-bold leading-none">MASA KINI</span>
+                    </div>
+                </h1>
+            </div>
+
+            <div>
+                <span class="bg-amber-600/80 text-white text-xs md:text-sm font-bold px-4 py-1.5 rounded-full uppercase tracking-widest mb-6 inline-block border border-amber-400">Opsi 2: Lora (Elegan & Sastra)</span>
+                <h1 class="font-lora uppercase tracking-wide">
+                    <div class="flex items-end justify-center gap-2 md:gap-4 mb-1 md:mb-2">
+                        <span class="text-4xl sm:text-5xl md:text-[4rem] font-bold leading-none">JELAJAHI</span>
+                        <span class="text-sm sm:text-xl md:text-2xl font-bold tracking-widest pb-1">MASA LALU</span>
+                    </div>
+                    <div class="flex items-end justify-center gap-2 md:gap-4">
+                        <span class="text-sm sm:text-xl md:text-2xl font-bold tracking-widest pb-1">PAHAMI</span>
+                        <span class="text-4xl sm:text-5xl md:text-[4rem] font-bold leading-none">MASA KINI</span>
+                    </div>
+                </h1>
+            </div>
+
+            <div>
+                <span class="bg-amber-600/80 text-white text-xs md:text-sm font-bold px-4 py-1.5 rounded-full uppercase tracking-widest mb-6 inline-block border border-amber-400">Opsi 3: Cormorant (Klasik & Premium)</span>
+                <h1 class="font-cormorant uppercase tracking-wide">
+                    <div class="flex items-end justify-center gap-2 md:gap-4 mb-1 md:mb-2">
+                        <span class="text-4xl sm:text-5xl md:text-[4rem] font-bold leading-none">JELAJAHI</span>
+                        <span class="text-sm sm:text-xl md:text-2xl font-bold tracking-widest pb-1">MASA LALU</span>
+                    </div>
+                    <div class="flex items-end justify-center gap-2 md:gap-4">
+                        <span class="text-sm sm:text-xl md:text-2xl font-bold tracking-widest pb-1">PAHAMI</span>
+                        <span class="text-4xl sm:text-5xl md:text-[4rem] font-bold leading-none">MASA KINI</span>
+                    </div>
+                </h1>
+            </div>
+
+            <div class="mt-8">
+                <p class="text-xs sm:text-sm md:text-base font-light mb-8 opacity-90 max-w-2xl mx-auto leading-relaxed">We are open to collaboration. Let's connect and create innovative solutions that drive growth, impact, and success together exploring new opportunities.</p>
+                <a href="#portfolio" class="bg-amber-600 hover:bg-amber-700 text-white px-8 md:px-10 py-3 rounded-md font-semibold transition shadow-lg inline-block text-sm md:text-base">Incididunt Ut</a>
+            </div>
+
+        </div>
+    </header>
+
+    <section id="stats-section" class="py-12 bg-amber-800 text-amber-50">
+        <div class="max-w-6xl mx-auto px-6 md:px-8 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-8 text-center">
+            <div>
+                <div class="text-3xl md:text-4xl font-bold mb-1"><span class="counter" data-target="500">0</span>+</div>
+                <div class="text-xs md:text-sm uppercase tracking-widest opacity-75">Lorem Ipsum</div>
+            </div>
+            <div>
+                <div class="text-3xl md:text-4xl font-bold mb-1"><span class="counter" data-target="120">0</span>+</div>
+                <div class="text-xs md:text-sm uppercase tracking-widest opacity-75">Dolor Sit</div>
+            </div>
+            <div>
+                <div class="text-3xl md:text-4xl font-bold mb-1"><span class="counter" data-target="50">0</span>+</div>
+                <div class="text-xs md:text-sm uppercase tracking-widest opacity-75">Amet Consectetur</div>
+            </div>
+            <div>
+                <div class="text-3xl md:text-4xl font-bold mb-1"><span class="counter" data-target="15">0</span>+</div>
+                <div class="text-xs md:text-sm uppercase tracking-widest opacity-75">Adipiscing Elit</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 md:py-20 max-w-6xl mx-auto px-6 md:px-8 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <div class="order-2 md:order-1">
+            <h2 class="text-3xl md:text-4xl mb-4 md:mb-6 font-playfair">Excepteur Sint Occaecat?</h2>
+            <p class="text-stone-600 mb-6 leading-relaxed text-sm md:text-base">
+                <strong>Lorem Ipsum</strong> dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <ul class="space-y-4 text-sm md:text-base">
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-amber-700 mt-1 mr-3"></i>
+                    <span>Duis aute irure dolor in reprehenderit in voluptate velit esse.</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-amber-700 mt-1 mr-3"></i>
+                    <span>Cillum dolore eu fugiat nulla pariatur.</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-amber-700 mt-1 mr-3"></i>
+                    <span>Excepteur sint occaecat cupidatat non proident, sunt in culpa.</span>
+                </li>
+            </ul>
+        </div>
+        <div class="order-1 md:order-2">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="History Book" class="rounded-lg shadow-2xl w-full">
+        </div>
+    </section>
+
+    <section id="services" class="py-16 md:py-20 bg-stone-200">
+        <div class="max-w-6xl mx-auto px-6 md:px-8">
+            <div class="text-center mb-10 md:mb-16">
+                <h2 class="text-3xl md:text-4xl mb-3 md:mb-4 font-playfair">Sunt In Culpa Qui Officia</h2>
+                <p class="text-stone-500 text-sm md:text-base">Deserunt mollit anim id est laborum sed ut perspiciatis unde.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center text-xl md:text-2xl mb-4 md:mb-6">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4 font-playfair">Nemo Enim Ipsam</h3>
+                    <p class="text-stone-600 text-sm md:text-base">Voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.</p>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center text-xl md:text-2xl mb-4 md:mb-6">
+                        <i class="fas fa-monument"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4 font-playfair">Neque Porro Quisquam</h3>
+                    <p class="text-stone-600 text-sm md:text-base">Est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam.</p>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-amber-100 text-amber-800 rounded-lg flex items-center justify-center text-xl md:text-2xl mb-4 md:mb-6">
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4 font-playfair">Eius Modi Tempora</h3>
+                    <p class="text-stone-600 text-sm md:text-base">Incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-stone-900 text-stone-400 py-12 md:py-16">
+        <div class="max-w-6xl mx-auto px-6 md:px-8 grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-12">
+            <div class="col-span-1 md:col-span-2 text-center md:text-left">
+                <div class="text-2xl font-bold text-white mb-4 md:mb-6">ABOUT<span class="text-amber-600">HISTORY</span>.ID</div>
+                <p class="mb-6 md:mb-6 max-w-sm mx-auto md:mx-0 text-sm md:text-base">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.</p>
+                <div class="flex justify-center md:justify-start space-x-4 text-xl">
+                    <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="text-center md:text-left">
+                <h4 class="text-white font-bold mb-4 md:mb-6">Vel Illum</h4>
+                <ul class="space-y-2 md:space-y-3 text-sm md:text-base">
+                    <li><a href="#" class="hover:text-amber-500">Qui Dolorem</a></li>
+                    <li><a href="#" class="hover:text-amber-500">Eum Iure</a></li>
+                    <li><a href="#" class="hover:text-amber-500">Reprehenderit</a></li>
+                    <li><a href="#" class="hover:text-amber-500">Voluptate</a></li>
+                </ul>
+            </div>
+            <div class="text-center md:text-left">
+                <h4 class="text-white font-bold mb-4 md:mb-6">Nihil Molestiae</h4>
+                <p class="text-sm">Email: lorem@ipsum.com</p>
+                <p class="text-sm mt-2">WhatsApp: +00 123-456-7890</p>
+                <p class="text-sm mt-2 text-stone-500 italic">Consequatur, Velit</p>
+            </div>
+        </div>
+        <div class="text-center mt-12 md:mt-16 pt-6 md:pt-8 border-t border-stone-800 text-[10px] md:text-xs uppercase tracking-widest">
+            &copy; 2026 Lorem Ipsum Dolor. Sit Amet Consectetur.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const counters = document.querySelectorAll('.counter');
+            const speed = 100;
+
+            const animateCounter = (counter) => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(() => animateCounter(counter), 15);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.5
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        counters.forEach(counter => animateCounter(counter));
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const statsSection = document.getElementById('stats-section');
+            if (statsSection) {
+                observer.observe(statsSection);
+            }
+
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('open');
+                const icon = btn.querySelector('i');
+                if (menu.classList.contains('open')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
